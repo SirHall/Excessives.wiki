@@ -24,4 +24,4 @@ If `value` falls outside the min-max range, it will clamp it back to those extre
 int oldVal = 100
 MathE.Clamp(oldVal, 15, 1).WriteLine();
 ```
->> 15
+> & 15
