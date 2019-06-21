@@ -67,7 +67,7 @@ byte1 = 00110010
 mask  = 11110000
 byte2 = 10101111
 
-result = 0011111
+res   = 00111111
 ```
 
 Any '1' in `mask` will apply the bit in `byte1` at the same position to the result, whilst '0' will apply the corresponding bit from `byte2`.
