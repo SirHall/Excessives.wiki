@@ -53,7 +53,7 @@ The most complex of the three, it also has the most interesting behaviour.
 
 If `value = 5`, `target = 10` and `delta = 8`, it will use up '5 delta' to move the value towards the target. If *value* reaches *target* in less than what the *delta* specified (here being 8), it will use the remaining *delta* to **rebound** the value back. Therefore, here it only took 5 to move the value to the target, leaving us with a remaining delta of 3. Therefore the value will then be rebound in the opposite direction by 3, returning the value 7.
 
-# ClampWrap
+## ClampWrap
 `MathE.ClampWrap(value, min, max);`
 
 If you have ever worked with rotations it can be frustrating to ensure that the range stays within [0-360). Whilst it may seem that this is an easy fix with a modulus, what if our value dips into the negative range and we want a minimum other than 0? This is where `MathE.ClampWrap()` comes in. 
@@ -62,7 +62,7 @@ It will ensure that if you require a value to stay in the range [min-max), it wi
 
 If your value goes 5 units above the maximum, it will cleanly wrap around your value to be the minimum + 5. (This coming from modulo ofcourse).
 
-# ReMap
+## ReMap
 `MathE.ReMap(value, inMin, inMax, outMin, outMax);`
 
 Let's say you're working with a value that you expect to fall within the range [0-1]. You then need this value to be remapped so that if it was originally halfway through [0-1] (simply the value 0.5), that it now needs to be halfway through the range [127-2048]. 
@@ -70,20 +70,20 @@ Or what if your value was 0.8? It needs to be 80% of the way through [127-2048] 
 
 Or even remap from the range [283-402] to [3-1023.502], it's easy and possible with `MathE.ReMap()`.
 
-# ToFloat/ToInt
+## ToFloat/ToInt
 `MathE.ToInt(boolVal);`
 `MathE.ToFloat(boolVal);`
 
 This is a simple boolean extension method that returns 0/0.0f for `false`, and 1/1.0f for `true`.
 
-# RoundToN
+## RoundToN
 `MathE.RoundToN(val, n);`
 `MathE.CeilToN(val, n);`
 `MathE.FloorToN(val, n);`
 
 Many times you need to be able to round numbers, but what if you need to round your number towards the nearest 3.05? Or round it up(or down) to the nearest 6?
 
-# Interpolation
+## Interpolation
 `MathE.Lerp(a, b, t);`
 
 Given the range [*a*-*b*], and a *t*, this returns a value that is *t* through that range.
@@ -98,13 +98,13 @@ QuadLerp will interpolate from [a-b] given t quadratically, instead of linearly.
 
 SineLerp will interpolate from [a-b] given t, but this time using a sine-wave segment.
 
-# Reverse Interpolation
+## Reverse Interpolation
 `MathE.UnLerp(a, b, lerped);`
 `MathE.UnQuadLerp(a, b, lerped);`
 
 Given a range [a-b] and a lerped value that falls within that range, the unlerp methods will return the original *t*.
 
-# Radian/Degrees Conversion
+## Radian/Degrees Conversion
 `yourDouble/Float.ToDeg();`
 `yourDouble/Float.ToRad();`
 
